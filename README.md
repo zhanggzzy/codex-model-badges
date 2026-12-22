@@ -14,9 +14,12 @@
 | 🌍 | GPT-6.1 Terra |
 | 🌤️ | GPT-6.2 Sol |
 | 💫 | GPT-6.2 Astra |
+| ☄️ | GPT-6.3 Astra |
 | ✨ | GPT-6 Astra |
 | 🌞 | GPT-6 Sol |
 | 🌙 | GPT-6 Luna |
+| 🟠 | GPT-5.6 Sol（历史模型） |
+| 🟢 | GPT-5.6 Terra（历史模型） |
 | 🧩 | 其他模型 |
 | ⚡ | Fast |
 | 🚀 | Ultrafast |

@@ -35,6 +35,21 @@ def main():
 
     expect_equal(badge("示例会话"), "☀️" + sep + "示例会话", "plain titles should get a model badge")
     expect_equal(
+        badge("示例会话", "gpt-6.3-astra"),
+        "☄️" + sep + "示例会话",
+        "GPT-6.3 Astra should get its own badge",
+    )
+    expect_equal(
+        badge("🧩" + sep + "示例会话", "gpt-6.3-astra"),
+        "☄️" + sep + "示例会话",
+        "an existing fallback badge should be replaced with the Astra badge",
+    )
+    expect_equal(
+        badge("☄️" + sep + "示例会话", "unlisted-model"),
+        "🧩" + sep + "示例会话",
+        "the Astra prefix should be replaceable and unknown models should use the fallback",
+    )
+    expect_equal(
         badge("示例会话", speed="fast"),
         "☀️ ⚡" + sep + "示例会话",
         "Fast mode should add a speed icon",
